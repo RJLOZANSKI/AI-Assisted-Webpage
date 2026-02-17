@@ -1,0 +1,80 @@
+AI Assisted Webpage: Complete User Prompts and Instructions
+
+---
+
+1. Help me create a public respository for this project
+
+2. generate the terminal commands. I already have the folder AI Assisted Webpage
+
+3. Pretend you are a web developer with 20 years of experience and strong knowledge of HTML, CSS, JavaScript, and Bootstrap. Create a web form that allows a user to toggle email communication preferences. Use the following text for the page, and replace [x] with a checkbox: 
+
+Email Preferences
+Critical alerts and notifications about your tax return [x]
+
+Information about special offers for tax services [x]
+
+Receive notifications of IRS changes and deadlines [x]
+
+Learn from a monthly tax newsletter with tax news and tips [x]
+“
+
+Name your html page “emailsettings.html”.
+
+4. I will now need to add a "Save" button. This form should send back to https://www.w3schools.com/action_page.php
+
+5. add a "Select/Deselect All" feature using JavaScript to select all checkboxes or deselect all checkboxes.
+
+6. lets edit the name from select/deselect to just Select All
+
+7. Lets edit again to just Select
+
+8. now use Bootstrap to format the page into a highly professional look. Enterprise grade
+
+9. That looks great. I like the toggle. Lets play around with the color scheme. Create a color scheme and background that is space themed
+
+10. rename the top navbar to Lozanski's AI Created Webpage
+
+11. I want the default setting to toggle all notifications on
+
+12. Should I be seeing form data populate in the w3 schools link I sent when I click save?
+
+13. yes
+
+14. The input was recieved by w3 schools as Your input was received as:
+selectAll=on&criticalAlerts=on&specialOffers=on&irsNotifications=on&newsletter=on 
+
+Is this how it should display?
+
+15. Can we have it submit both true and false?
+
+16. no just change on to true
+
+17. does select all need to show as true also or can that just be omitted. I only need the selector to check the other boxes or uncheck them, but it does not need to pass the data that select all was checked
+
+18. perfect. Can you add a rocket ship to the left side of the form and a moon to the right side of the form?
+
+19. can we have the moon and rocket ship move across the screen 
+
+20. they are now moving but I still see the text at the top of the screen
+
+21. the rocket does not disappear behind the bootstrap page. It stays in front. Lets also change the rocket ship to a UFO
+
+22. we are really close now. The ufo does not make it to the moon before reverting back. Can you make it reach all the way to the moon before it resets?
+
+23. make the moon move slower
+
+24. okay lets discard the moon and ufo all together. Lets have periodic shooting stars come across the screen instead
+
+25. the code is still at the bottom of the screen
+
+26. almost. The following is still visible
+
+/* Shooting star styles */ .shooting-star { position: fixed; top: 0; left: 0; width: 2px; height: 80px; background: linear-gradient(180deg, #fff 0%, #a3d8f4 80%, transparent 100%); opacity: 0.8; border-radius: 2px; pointer-events: none; z-index: 10;
+
+27. almost perfect. when the shooting star crosses the bootstrap card, I want the shooting star to be behind the card. 
+
+28. This is perfect. Thanks!
+
+29. can you export all of these prompts into a word doc? (See <attachments> above for file contents. You may not need to search or read the file again.)
+
+30. I need every prompt that I gave to you in the session. Some prompts are missing (See <attachments> above for file contents. You may not need to search or read the file again.)
